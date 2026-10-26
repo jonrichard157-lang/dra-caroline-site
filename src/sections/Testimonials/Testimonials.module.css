@@ -81,11 +81,31 @@
   }
 }
 
-/* ---------- Grade ---------- */
+/* ---------- Grade ----------
+   Flex (não grid) para centralizar a última linha: a Google devolve até 5
+   avaliações, que ficam 3 + 2 no desktop em vez de 4 + 1 sobrando. */
 .grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  --columns: 1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: var(--space-md);
+}
+
+.grid > * {
+  flex: 0 0 calc((100% - (var(--columns) - 1) * var(--space-md)) / var(--columns));
+}
+
+@media (min-width: 640px) {
+  .grid {
+    --columns: 2;
+  }
+}
+
+@media (min-width: 1000px) {
+  .grid {
+    --columns: 3;
+  }
 }
 
 .footer {
