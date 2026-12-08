@@ -110,7 +110,7 @@ comercial. Onde alterar:
 | Formas de pagamento | `src/data/faqs.ts` (pergunta "Quais formas de pagamento são aceitas?") | Mesma lógica acima — direciona ao WhatsApp até haver confirmação. |
 | Formação, especializações e cursos | `src/data/professional.ts` | Atualmente marcados como "A confirmar com a profissional". Substitua pelos dados reais e verificados. |
 | Depoimentos de pacientes | `src/data/testimonials.ts` | São exemplos genéricos (`isPlaceholder: true`). Substitua por depoimentos reais e autorizados. |
-| Domínio final do site | `index.html`, `public/robots.txt`, `public/sitemap.xml` | Troque `https://www.draCarolineFloriano.com.br/` pelo domínio real após a compra/configuração. |
+| Domínio final do site | `index.html`, `public/robots.txt`, `public/sitemap.xml` | Troque `https://clinicacarolinefloriano.com/` pelo domínio real após a compra/configuração. |
 | Imagem de compartilhamento (Open Graph) | `index.html` (`og:image`) e `public/og-cover.jpg` | Adicione uma imagem de 1200x630px em `public/og-cover.jpg` (ainda não incluída). |
 | Crédito de desenvolvimento | `src/sections/Footer/Footer.tsx` | Substitua "a confirmar" pelo crédito desejado, ou remova a linha. |
 
